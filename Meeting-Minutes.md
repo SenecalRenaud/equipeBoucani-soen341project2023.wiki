@@ -5,3 +5,7 @@ Deciding which technologies to use:
 * Flask for backend
 * Google login
 * MongoDB as the database
+
+Determining core features of the project and updating readme.md with appropriate information.
+
+Create issues for the core features and assign them to team members.
