@@ -3,3 +3,4 @@ Deciding which technologies to use:
 * React for frontend
 * Flask for backend
 * Google login
+* MongoDB as the database
