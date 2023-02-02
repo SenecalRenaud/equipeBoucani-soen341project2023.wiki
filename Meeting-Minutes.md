@@ -1,4 +1,4 @@
-Meeting #1 January 31, 2023 - 12:00pm
+## Meeting #1 January 31, 2023 - 12:00pm
 
 Deciding which technologies to use:
 * React for frontend
