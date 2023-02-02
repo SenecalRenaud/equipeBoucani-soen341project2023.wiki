@@ -9,3 +9,9 @@ Deciding which technologies to use:
 Determining core features of the project and updating readme.md with appropriate information.
 
 Create issues for the core features and assign them to team members.
+
+## Meeting #2 February 1, 2023 - 10:00pm
+
+Meeting with Jimi and the team to show progress.
+
+Discussed different database options, Firebase works well with Google login API.
