@@ -10,4 +10,4 @@ Determining core features of the project and updating readme.md with appropriate
 
 Create issues for the core features and assign them to team members.
 
-https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/8
+issue #8
