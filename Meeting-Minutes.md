@@ -15,3 +15,12 @@ Create issues for the core features and assign them to team members.
 Meeting with Jimi to show progress.
 
 Discussed different database options, Firebase works well with Google login API.
+
+## Meeting #3 February 10, 2023 - 1:15pm
+
+Meeting during tutorial
+
+Planned next meeting on Tuesday Feb 14th. Most people unavailable to work on following weekend, decided to work on sprint 2 the following week.
+
+## Meeting #4 February 14, 2023 - 11:30am
+
