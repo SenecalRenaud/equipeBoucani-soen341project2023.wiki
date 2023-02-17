@@ -24,3 +24,12 @@ Planned next meeting on Tuesday Feb 14th. Most people unavailable to work on fol
 
 ## Meeting #4 February 14, 2023 - 11:30am
 
+Clarify objectives for sprint 2 and split the work
+
+# February 15, 2023 Antoine and Patrick meeting
+
+Discussing front end
+
+# February 16, 2023 Antoine and Renaud meeting
+
+Discussing backend
