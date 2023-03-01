@@ -31,8 +31,8 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 (_ points)
 
 **Tasks:**
-* Create Job Posting page with a form connected to the Backend
-* Integrate page into the Frontend
+* Issue 4: Create Job Posting page with a form connected to the Backend
+* [Issue #23: Integrate page into the Frontend](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/23 "Issue 23")
 * [Issue #20: Add options to manage, edit and delete postings by Employers and Admin accounts](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/20)
 
 **Acceptance Criteria:** 
