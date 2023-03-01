@@ -58,13 +58,13 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 **Tasks:**
 * Finalize login system choice
-* Set up account creation for employers and job seekers
+* [Issue #21: Set up account creation for employers and job seekers](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/21 "Issue 21")
 * [Issue #10: Setting up relational database to at least store users' profiles and data](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/10 "Issue 10")
 * Manually set up admin account(s)
 
 **Acceptance Criteria:** 
 
-TBD if google log in will be used.
+TBD if google login will be used.
 
 ## Story #6: As a user, I would like to be able to search for and apply to job postings
 
@@ -74,7 +74,7 @@ TBD if google log in will be used.
 
 **Tasks:**
 * Create search system for postings
-* Create tag system for employers to add relevant tags to postings
-* Allow users to filter and search using tags
+* [Issue #25: Create tag system for employers to add relevant tags to postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/25 "Issue 25")
+* Issue #7: Allow users to filter and search using tags
 
 **Acceptance Criteria:** 
