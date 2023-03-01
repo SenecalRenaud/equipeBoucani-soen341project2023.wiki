@@ -1,6 +1,4 @@
-All User Stories
-
-## As a Job Seeker, I would like to receive an email notification if I get accepted for an interview 
+## Story #1: As a Job Seeker, I would like to receive an email notification if I get accepted for an interview 
 
 [Issue #2: Send emails when chosen for interview](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/2 "Send emails when chosen for interview")
 
@@ -9,7 +7,7 @@ All User Stories
 Tasks:
 * Set up notifications to user's email address when an employer accepts them for an interview
 
-## As a user, I'd like a way to create a profile page for Employers to see my info
+## Story #2: As a user, I'd like a way to create a profile page for Employers to see my info
 
 [Issue 3: Profile page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/3 "Issue 3")
 
@@ -20,7 +18,7 @@ Tasks:
 * Create system to store user info and files such as CVs
 * Create employer view of these profiles where they can look without editing
 
-## As an employer, I would like to be able to post job applications for people to apply to.
+## Story #3: As an employer, I would like to be able to post job applications for people to apply to.
 
 [Issue 4: Implement Job Posting](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/4 "Issue 4")
 
@@ -31,7 +29,7 @@ Tasks:
 * Integrate page into the Frontend
 * Add options to manage postings by Employers and Admin accounts
 
-## As a user, I'd like there to be a main page where I can then navigate to any other page on the platform
+## Story #4: As a user, I'd like there to be a main page where I can then navigate to any other page on the platform
 
 [Issue 5: Create Main Page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/5 "Issue 5")
 
@@ -42,7 +40,7 @@ Tasks:
 * Create Backend and webapp structure linked to the database - Partially done: [PR #16 from Antoine](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/16 "Antoine webapp structure prototype: The entire project skeleton and working prototype")
 * Intergate main page with Backend - Partially done: [PR #18 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/18 "PR: Frontend changes made previously modified to fit teams folder structure")
 
-## As a user, I'd like to be able to create and log into my account
+## Story #5: As a user, I'd like to be able to create and log into my account
 
 [Issue 6: Implement user Login using Google authentication](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/6 "Issue 6")
 
@@ -56,7 +54,7 @@ Tasks:
 
 TBD if google log in will be used.
 
-## As a user, I would like to be able to search for and apply to job postings
+## Story #6: As a user, I would like to be able to search for and apply to job postings
 
 [Issue 7: Add a search filtering system for job postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/7 "Issue 7")
 
