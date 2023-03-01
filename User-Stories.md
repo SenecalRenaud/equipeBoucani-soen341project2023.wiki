@@ -50,7 +50,18 @@ Tasks:
 Tasks:
 * Finalize login system choice
 * Set up account creation for employers and job seekers
-* [Setting up relational database to at least store users' profiles and data](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/10)
+* [Issue 10: Setting up relational database to at least store users' profiles and data](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/10 "Issue 10")
 * Manually set up admin account(s)
 
 TBD if google log in will be used.
+
+## As a user, I would like to be able to search for and apply to job postings
+
+[Issue 7: Add a search filtering system for job postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/7 "Issue 7")
+
+(Story Points TBD)
+
+Tasks:
+* Create search system for postings
+* Create tag system for employers to add relevant tags to postings
+* Allow users to filter and search using tags
