@@ -38,8 +38,9 @@ Tasks:
 (_ points)
 
 Tasks:
-* Create main page (Frontend only)
-* Intergate main page with Backend
+* Create main page (Frontend only) - DONE: [PR #15 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/15 "PR: src folder - contains main page")
+* Create Backend and webapp structure linked to the database - Partially done: [PR #16 from Antoine](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/16 "Antoine webapp structure prototype: The entire project skeleton and working prototype")
+* Intergate main page with Backend - Partially done: [PR #18 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/18 "PR: Frontend changes made previously modified to fit teams folder structure")
 
 ## As a user, I'd like to be able to create and log into my account
 
