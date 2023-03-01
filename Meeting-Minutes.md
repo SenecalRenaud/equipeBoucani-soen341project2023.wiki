@@ -37,3 +37,11 @@ Discussing backend
 ### February 21, 2023 Antoine and Jack meeting [~1h]
 
 Discussing frontend integration and project structure
+
+### February 21, 2023 Antoine and Renaud meeting [~1h]
+
+Discussing backend and assigning tasks
+
+## Meeting #3 March 1st, 2023 - 1:15pm
+
+Discussing sprint 2 deliverables and distributing final tasks for sprint
