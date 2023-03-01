@@ -2,7 +2,7 @@ All User Stories
 
 ## As a Job Seeker, I would like to receive an email notification if I get accepted for an interview 
 
-https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/2
+[Issue #2: Send emails when chosen for interview](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/2 "Send emails when chosen for interview")
 
 (_ points)
 
@@ -11,7 +11,7 @@ Tasks:
 
 ## As a user, I'd like a way to create a profile page for Employers to see my info
 
-https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/3
+[Issue 3: Profile page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/3 "Issue 3")
 
 (_ points)
 
@@ -22,7 +22,7 @@ Tasks:
 
 ## As an employer, I would like to be able to post job applications for people to apply to.
 
-https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/4
+[Issue 4: Implement Job Posting](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/4 "Issue 4")
 
 (_ points)
 
@@ -33,7 +33,7 @@ Tasks:
 
 ## As a user, I'd like there to be a main page where I can then navigate to any other page on the platform
 
-https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/5
+[Issue 5: Create Main Page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/5 "Issue 5")
 
 (_ points)
 
@@ -43,7 +43,7 @@ Tasks:
 
 ## As a user, I'd like to be able to create and log into my account
 
-https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/6
+[Issue 6: Implement user Login using Google authentication](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/6 "Issue 6")
 
 (Story points TBD)
 
