@@ -4,8 +4,12 @@
 
 (_ points)
 
-Tasks:
+**Tasks:**
 * Set up notifications to user's email address when an employer accepts them for an interview
+
+**Acceptance criteria:**
+
+User must get notification of acceptance within a reasonable amount of time (?) of being accepted
 
 ## Story #2: As a user, I'd like a way to create a profile page for Employers to see my info
 
@@ -13,10 +17,12 @@ Tasks:
 
 (_ points)
 
-Tasks:
+**Tasks:**
 * Create system for users to create accounts
 * Create system to store user info and files such as CVs
 * Create employer view of these profiles where they can look without editing
+
+**Acceptance Criteria:** 
 
 ## Story #3: As an employer, I would like to be able to post job applications for people to apply to.
 
@@ -24,10 +30,12 @@ Tasks:
 
 (_ points)
 
-Tasks:
+**Tasks:**
 * Create Job Posting page with a form connected to the Backend
 * Integrate page into the Frontend
 * [Issue #20: Add options to manage, edit and delete postings by Employers and Admin accounts](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/20)
+
+**Acceptance Criteria:** 
 
 ## Story #4: As a user, I'd like there to be a main page where I can then navigate to any other page on the platform
 
@@ -35,10 +43,12 @@ Tasks:
 
 (_ points)
 
-Tasks:
+**Tasks:**
 * Create main page (Frontend only) - DONE: [PR #15 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/15 "PR: src folder - contains main page")
 * Create Backend and webapp structure linked to the database - Partially done: [PR #16 from Antoine](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/16 "Antoine webapp structure prototype: The entire project skeleton and working prototype")
 * Intergate main page with Backend - Partially done: [PR #18 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/18 "PR: Frontend changes made previously modified to fit teams folder structure")
+
+**Acceptance Criteria:** 
 
 ## Story #5: As a user, I'd like to be able to create and log into my account
 
@@ -46,11 +56,13 @@ Tasks:
 
 (Story points TBD)
 
-Tasks:
+**Tasks:**
 * Finalize login system choice
 * Set up account creation for employers and job seekers
 * [Issue 10: Setting up relational database to at least store users' profiles and data](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/10 "Issue 10")
 * Manually set up admin account(s)
+
+**Acceptance Criteria:** 
 
 TBD if google log in will be used.
 
@@ -60,7 +72,9 @@ TBD if google log in will be used.
 
 (Story Points TBD)
 
-Tasks:
+**Tasks:**
 * Create search system for postings
 * Create tag system for employers to add relevant tags to postings
 * Allow users to filter and search using tags
+
+**Acceptance Criteria:** 
