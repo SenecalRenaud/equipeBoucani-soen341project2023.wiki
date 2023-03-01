@@ -38,7 +38,7 @@ Discussing backend
 
 Discussing frontend integration and project structure
 
-### February 21, 2023 Antoine and Renaud meeting [~1h]
+### February 28, 2023 Antoine and Renaud meeting [~1h]
 
 Discussing backend and assigning tasks
 
