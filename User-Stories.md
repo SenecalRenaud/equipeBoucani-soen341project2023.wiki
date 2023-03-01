@@ -16,8 +16,12 @@ https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/4
 
 https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/5
 
-## As a user, I want to be able to log into my account using my Google information. (Points TBD)
+## As a user, I'd like there to be a main page where I can then navigate to any other page on the platform
 
-https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/6
+https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/5
 
-First must set up the back end, this issue will probably be addressed in sprint 3
+## As a user, I want to be able to add a job posting
+
+https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/10
+
+Basic setup of the backend and linking frontend and backend
