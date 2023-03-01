@@ -18,8 +18,8 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 (_ points)
 
 **Tasks:**
-* Create system for users to create accounts
-* Create system to store user info and files such as CVs
+* [Issue #21: Create system for users to create accounts](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/21 "Issue 21")
+* [Issue #22: Create system to store user info and files such as CVs](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/22 "Issue 22")
 * Create employer view of these profiles where they can look without editing
 
 **Acceptance Criteria:** 
