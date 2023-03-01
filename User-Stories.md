@@ -13,7 +13,7 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 ## Story #2: As a user, I'd like a way to create a profile page for Employers to see my info
 
-[Issue 3: Profile page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/3 "Issue 3")
+[Issue #3: Profile page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/3 "Issue 3")
 
 (_ points)
 
@@ -26,12 +26,12 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 ## Story #3: As an employer, I would like to be able to post job applications for people to apply to.
 
-[Issue 4: Implement Job Posting](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/4 "Issue 4")
+[Issue #4: Implement Job Posting](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/4 "Issue 4")
 
 (_ points)
 
 **Tasks:**
-* Issue 4: Create Job Posting page with a form connected to the Backend
+* Issue #4: Create Job Posting page with a form connected to the Backend
 * [Issue #23: Integrate page into the Frontend](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/23 "Issue 23")
 * [Issue #20: Add options to manage, edit and delete postings by Employers and Admin accounts](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/20)
 
@@ -39,7 +39,7 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 ## Story #4: As a user, I'd like there to be a main page where I can then navigate to any other page on the platform
 
-[Issue 5: Create Main Page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/5 "Issue 5")
+[Issue #5: Create Main Page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/5 "Issue 5")
 
 (_ points)
 
@@ -52,14 +52,14 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 ## Story #5: As a user, I'd like to be able to create and log into my account
 
-[Issue 6: Implement user Login using Google authentication](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/6 "Issue 6")
+[Issue #6: Implement user Login using Google authentication](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/6 "Issue 6")
 
 (Story points TBD)
 
 **Tasks:**
 * Finalize login system choice
 * Set up account creation for employers and job seekers
-* [Issue 10: Setting up relational database to at least store users' profiles and data](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/10 "Issue 10")
+* [Issue #10: Setting up relational database to at least store users' profiles and data](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/10 "Issue 10")
 * Manually set up admin account(s)
 
 **Acceptance Criteria:** 
@@ -68,7 +68,7 @@ TBD if google log in will be used.
 
 ## Story #6: As a user, I would like to be able to search for and apply to job postings
 
-[Issue 7: Add a search filtering system for job postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/7 "Issue 7")
+[Issue #7: Add a search filtering system for job postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/7 "Issue 7")
 
 (Story Points TBD)
 
