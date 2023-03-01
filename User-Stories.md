@@ -44,9 +44,9 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 (_ points)
 
 **Tasks:**
-* Create main page (Frontend only) - DONE: [PR #15 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/15 "PR: src folder - contains main page")
-* Create Backend and webapp structure linked to the database - Partially done: [PR #16 from Antoine](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/16 "Antoine webapp structure prototype: The entire project skeleton and working prototype")
-* Intergate main page with Backend - Partially done: [PR #18 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/18 "PR: Frontend changes made previously modified to fit teams folder structure")
+* Issue #5: Create main page (Frontend only) - DONE: [PR #15 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/15 "PR: src folder - contains main page")
+* [Issue #24: Create Backend and webapp structure linked to the database](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/24 "Issue 24") - Partially done: [PR #16 from Antoine](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/16 "Antoine webapp structure prototype: The entire project skeleton and working prototype")
+* [Issue #23: Intergate main page with Backend](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/23 "Issue 23") - Partially done: [PR #18 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/18 "PR: Frontend changes made previously modified to fit teams folder structure")
 
 **Acceptance Criteria:** 
 
