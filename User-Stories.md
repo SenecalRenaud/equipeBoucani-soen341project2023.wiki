@@ -50,15 +50,7 @@ Tasks:
 Tasks:
 * Finalize login system choice
 * Set up account creation for employers and job seekers
+* [Setting up relational database to at least store users' profiles and data](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/10)
 * Manually set up admin account(s)
 
 TBD if google log in will be used.
-
-## As a user, I want to be able to add a job posting
-
-https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/10
-
-(_ points)
-
-Tasks:
-* Basic setup of the backend and linking frontend and backend
