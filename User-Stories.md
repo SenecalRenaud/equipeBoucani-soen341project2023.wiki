@@ -2,7 +2,7 @@
 
 [Issue #2: Send emails when chosen for interview](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/2 "Send emails when chosen for interview")
 
-(_ points)
+**Story Points:** 5
 
 **Tasks:**
 * Set up notifications to user's email address when an employer accepts them for an interview
@@ -15,7 +15,7 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 [Issue #3: Profile page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/3 "Issue 3")
 
-(_ points)
+**Story Points:** 8
 
 **Tasks:**
 * [Issue #21: Create system for users to create accounts](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/21 "Issue 21")
@@ -28,7 +28,7 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 [Issue #4: Implement Job Posting](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/4 "Issue 4")
 
-(_ points)
+**Story Points:** 6
 
 **Tasks:**
 * Issue #4: Create Job Posting page with a form connected to the Backend
@@ -41,7 +41,7 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 [Issue #5: Create Main Page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/5 "Issue 5")
 
-(_ points)
+**Story Points:** 6
 
 **Tasks:**
 * Issue #5: Create main page (Frontend only) - DONE: [PR #15 from Jack](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/pull/15 "PR: src folder - contains main page")
@@ -54,7 +54,7 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 [Issue #6: Implement user Login using Google authentication](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/6 "Issue 6")
 
-(Story points TBD)
+**Story Points:** 8
 
 **Tasks:**
 * Finalize login system choice
@@ -70,7 +70,7 @@ TBD if google login will be used.
 
 [Issue #7: Add a search filtering system for job postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/7 "Issue 7")
 
-(Story Points TBD)
+**Story Points:** 7
 
 **Tasks:**
 * Create search system for postings
