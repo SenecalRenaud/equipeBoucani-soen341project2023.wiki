@@ -27,8 +27,7 @@ Tasks:
 Tasks:
 * Create Job Posting page with a form connected to the Backend
 * Integrate page into the Frontend
-* Add options to manage postings by Employers and Admin accounts
-* [Edit and delete posting](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/20)
+* [Issue #20: Add options to manage, edit and delete postings by Employers and Admin accounts](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/20)
 
 ## Story #4: As a user, I'd like there to be a main page where I can then navigate to any other page on the platform
 
