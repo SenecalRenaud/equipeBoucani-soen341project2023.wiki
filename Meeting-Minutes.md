@@ -51,3 +51,6 @@ Fixing backend CORS route issues and implementing CRUD operations
 
 ### March 1st, 2023 Antoine and Patrick [~1h]
 Process of adding pages/forms to deployable frontend
+
+### March 1st, 2023 Renaud and Antoine [~1h]
+Deployment and demo videos
