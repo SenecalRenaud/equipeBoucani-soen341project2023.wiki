@@ -106,13 +106,13 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 **Risk:**
 
-* Employer can edit user/student profiles instead of only viewing them
+* Profiles/Accounts get stored incorrectly or do not get stored in the database
 
-* Probability: Low, the roles (employer/student/admin) are to be linked to every profile
+* Probability: Medium, two different databases are used with two different schemas
 
-* Impact: Big, user information leak and editing of personal information
+* Impact: Big, The site would be unusable
 
-* Countermeasures: Integration Testing, never be able to edit information from viewing page
+* Countermeasures: Integration Testing, manual testing
 
 TBD if google login will be used.
 
@@ -128,3 +128,13 @@ TBD if google login will be used.
 * Issue #7: Allow users to filter and search using tags
 
 **Acceptance Criteria:** 
+
+**Risk:**
+
+* Search bar does not search or shows irrelevant postings
+
+* Probability: Low, searching through the database and displaying postings is simple
+
+* Impact: Medium, users would not be able to sort the postings
+
+* Countermeasures: Integration Testing, manual testing
