@@ -11,6 +11,9 @@
 
 User must get notification of acceptance within a reasonable amount of time (?) of being accepted
 
+**Risk:**
+
+
 ## Story #2: As a user, I'd like a way to create a profile page for Employers to see my info
 
 [Issue #3: Profile page](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/3 "Issue 3")
