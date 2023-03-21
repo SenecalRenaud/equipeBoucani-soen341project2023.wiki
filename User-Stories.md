@@ -34,6 +34,16 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 **Acceptance Criteria:** 
 
+**Risk:**
+
+* Employer can edit user/student profiles instead of only viewing them
+
+* Probability: Low, the roles (employer/student/admin) are to be linked to every profile
+
+* Impact: Big, user information leak and editing of personal information
+
+* Countermeasures: Integration Testing, never be able to edit information from viewing page
+
 ## Story #3: As an employer, I would like to be able to post job applications for people to apply to.
 
 [Issue #4: Implement Job Posting](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/4 "Issue 4")
@@ -46,6 +56,16 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 * [Issue #20: Add options to manage, edit and delete postings by Employers and Admin accounts](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/20)
 
 **Acceptance Criteria:** 
+
+**Risk:**
+
+* Page gets incorrectly sent to the backend
+
+* Probability: Medium, the storage of files and user data into Firebase and MySQL can be complex
+
+* Impact: Medium, no data leak, but severe impact on usability of website
+
+* Countermeasures: Integration Testing, test with dummy postings with different types of data and files
 
 ## Story #4: As a user, I'd like there to be a main page where I can then navigate to any other page on the platform
 
@@ -60,6 +80,16 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 **Acceptance Criteria:** 
 
+**Risk:**
+
+* Main page displays incorrectly
+
+* Probability: Low, the main page is simple and does not contain too much information
+
+* Impact: Low, information displayed incorrectly (only esthetics)
+
+* Countermeasures: Testing page on various devices
+
 ## Story #5: As a user, I'd like to be able to create and log into my account
 
 [Issue #6: Implement user Login using Google authentication](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/6 "Issue 6")
@@ -73,6 +103,16 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 * Manually set up admin account(s)
 
 **Acceptance Criteria:** 
+
+**Risk:**
+
+* Employer can edit user/student profiles instead of only viewing them
+
+* Probability: Low, the roles (employer/student/admin) are to be linked to every profile
+
+* Impact: Big, user information leak and editing of personal information
+
+* Countermeasures: Integration Testing, never be able to edit information from viewing page
 
 TBD if google login will be used.
 
