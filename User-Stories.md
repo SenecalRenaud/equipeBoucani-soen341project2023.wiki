@@ -13,6 +13,13 @@ User must get notification of acceptance within a reasonable amount of time (?) 
 
 **Risk:**
 
+The e-mail is sent to the incorrect address.
+
+Probability: Low since every user is linked to e-mail
+
+Impact: Big, user information would be given to the wrong person
+
+Countermeasures: Integration Testing, verify e-mail two different ways before sending e-mail
 
 ## Story #2: As a user, I'd like a way to create a profile page for Employers to see my info
 
