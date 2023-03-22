@@ -54,3 +54,18 @@ Process of adding pages/forms to deployable frontend
 
 ### March 1st, 2023 Renaud and Antoine [~1h]
 Deployment and demo videos
+
+### March 7th, 2023 Jack and Antoine [~3h]
+troubleshooting sql integration to mac 
+
+### March 9th, 2023 Jack and Antoine [~2h]
+developing profiles feature
+
+### March 21st, 2023 Jack and Renaud [~1h]
+ownership switch in order to give Renaud admin to make some changes to git
+
+### March 21st, 2023 Antoine and Patrick [~2h]
+discussion on firebase, future plans and ways to improve 
+
+### March 22nd, 2023 Jack and Antoine [~2h]
+debugging, new mac related problems, and fire base problems
