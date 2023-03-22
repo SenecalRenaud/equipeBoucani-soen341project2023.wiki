@@ -132,7 +132,7 @@ TBD if google login will be used.
 
 **Story Points:** 10
 
-* Reason: This requires a distinction between employer and student (which means user profiles work) plus sorting and displaying items from database
+* Reason: This requires a distinction between employer and student (which means user profiles work), sorting and displaying items from database and uploading documents/applying to postings. This means 3 main requirements must be completed
 
 **Tasks:**
 * Create search system for postings
