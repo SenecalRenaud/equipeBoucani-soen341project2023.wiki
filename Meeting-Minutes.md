@@ -1,4 +1,4 @@
-## Meeting #1 January 31, 2023 - 12:00pm
+## Full team Meeting #1 January 31, 2023 - 12:00pm
 
 Deciding which technologies to use:
 * React for frontend
@@ -10,19 +10,19 @@ Determining core features of the project and updating readme.md with appropriate
 
 Create issues for the core features and assign them to team members.
 
-## Meeting #2 February 1, 2023 - 10:00pm
+## Full team Meeting #2 February 1, 2023 - 10:00pm
 
 Meeting with Jimi to show progress.
 
 Discussed different database options, Firebase works well with Google login API.
 
-## Meeting #3 February 10, 2023 - 1:15pm
+## Full team Meeting #3 February 10, 2023 - 1:15pm
 
 Meeting during tutorial
 
 Planned next meeting on Tuesday Feb 14th. Most people unavailable to work on following weekend, decided to work on sprint 2 the following week.
 
-## Meeting #4 February 14, 2023 - 11:30am
+## Full team Meeting #4 February 14, 2023 - 11:30am
 
 Clarify objectives for sprint 2 and split the work
 
@@ -42,7 +42,7 @@ Discussing frontend integration and project structure
 
 Discussing backend and assigning tasks
 
-## Meeting #3 March 1st, 2023 - 1:15pm
+## Full team Meeting #5 March 1st, 2023 - 1:15pm
 
 Discussing sprint 2 deliverables and distributing final tasks for sprint
 
