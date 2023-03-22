@@ -130,17 +130,15 @@ TBD if google login will be used.
 
 [Issue #7: Add a search filtering system for job postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/7 "Issue 7")
 
-[Issue #25: Create tag system for employers to add relevant tags to postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/25 "Issue 25")
-
-[Issue #29: User applying to posting and upload relevant document](https://github.com/SenecalRenaud/equipeBoucani-soen341project2023/issues/29)
-
 **Story Points:** 10
 
 * Reason: This requires a distinction between employer and student (which means user profiles work) plus sorting and displaying items from database
 
 **Tasks:**
 * Create search system for postings
-
+* [Issue #25: Create tag system for employers to add relevant tags to postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/25 "Issue 25")
+* [Issue #29: User applying to posting and upload relevant document](https://github.com/SenecalRenaud/equipeBoucani-soen341project2023/issues/29)
+* [Issue #7: Add a search filtering system for job postings](https://github.com/Spiratatoe/equipeBoucani-soen341project2023/issues/7 "Issue 7")
 
 **Acceptance Criteria:** 
 
