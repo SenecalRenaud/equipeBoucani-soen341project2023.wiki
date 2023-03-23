@@ -69,3 +69,6 @@ discussion on firebase, future plans and ways to improve
 
 ### March 22nd, 2023 Jack and Antoine [~2h]
 debugging, new mac related problems, and fire base problems
+
+### March 22nd, 2023 Ozan and Antoine [~1h]
+discussion on firebase, job posting system, resolving Ozan's Pull Request conflicts and merging the PR
