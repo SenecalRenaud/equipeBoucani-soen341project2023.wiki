@@ -73,8 +73,11 @@ debugging, new mac related problems, and fire base problems
 ### March 22nd, 2023 Ozan and Antoine [~1h]
 discussion on firebase, job posting system, resolving Ozan's Pull Request conflicts and merging the PR
 
-### March 22nd, 2023 Renaud and Antoine [~5h]
+### March 22nd, 2023 Renaud and Antoine [~7h]
 working on user system with firebase and frontend authentication
 
-### March 23nd, 2023 Renaud and Antoine [~6h]
+### March 23rd, 2023 Renaud and Antoine [~6h]
 working on user system with firebase and frontend authentication
+
+## March 23rd, 2023 Whole team with TA [~0.5h]
+Sprint 3 DEMO
