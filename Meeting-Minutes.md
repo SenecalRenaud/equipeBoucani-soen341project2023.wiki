@@ -81,3 +81,6 @@ working on user system with firebase and frontend authentication
 
 ## March 23rd, 2023 Whole team with TA [~0.5h]
 Sprint 3 DEMO
+
+### March 30th, 2023 Patrick and Antoine [~1h]
+Discussing important bugs and job applications basic design
