@@ -84,3 +84,6 @@ Sprint 3 DEMO
 
 ### March 30th, 2023 Patrick and Antoine [~1h]
 Discussing important bugs and job applications basic design
+
+### April 5th, 2023 Ozan and Antoine [~1.5h]
+Resolving merge conflicts and discussing Antoine's work on the backend
