@@ -96,3 +96,6 @@ Discussing the Job Application system and features that are currently under deve
 
 ### April 12th,2023 Patrick, Jack, and Antoine [~0.5h]
 Planning tasks for styling with dynamic design in mind for the new features.
+
+### April 13th, 2023 Patrick,Jack and Antoine [~1.25h]
+Discuss and Give final tasks to frontend guys (Patrick and Jack) and adapting for each's systems 
