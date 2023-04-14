@@ -4,7 +4,8 @@
 
 **Story Points:** 5
 
-* Reason: This is a simple action that can be done in one function only
+* Reason: This is a simple action that can be done in one function only, but requires backend implementation
+
 
 **Tasks:**
 * Set up notifications to user's email address when an employer accepts them for an interview
