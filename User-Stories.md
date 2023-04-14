@@ -39,11 +39,13 @@ User must get notification of acceptance within a reasonable amount of time (wit
 
 **Acceptance Criteria:** 
 
+* The user is able to create an account, sign in and view their profile information (data and files)
+
 **Risk:**
 
 * Employer can edit user/student profiles instead of only viewing them
 
-* Probability: Low, the roles (employer/student/admin) are to be linked to every profile
+* Probability: Low, the roles (employer/student/admin) are to be linked to every profile and verified when accessing profiles
 
 * Impact: Big, user information leak and editing of personal information
 
