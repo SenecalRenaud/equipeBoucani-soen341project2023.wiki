@@ -12,7 +12,7 @@
 
 **Acceptance criteria:**
 
-User must get notification of acceptance within a reasonable amount of time (?) of being accepted
+User must get notification of acceptance within a reasonable amount of time (within a minute) of being accepted
 
 **Risk:**
 
