@@ -88,6 +88,9 @@ Discussing important bugs and job applications basic design
 ### April 5th, 2023 Ozan and Antoine [~1.5h]
 Resolving merge conflicts and discussing Antoine's work on the backend
 
+### April 7th, 2023 Renaud and Jack [~1h]
+Discussing pages needed for application implementation
+
 ### April 10th,2023 Renaud and Antoine [~1.5h]
 Updates and bug fixes on all different active branches, planning common focus for code delivery
 
@@ -97,8 +100,11 @@ Discussing the Job Application system and features that are currently under deve
 ### April 12th,2023 Patrick, Jack, and Antoine [~0.5h]
 Planning tasks for styling with dynamic design in mind for the new features.
 
-### April 13th, 2023 Patrick,Jack and Antoine [~1.25h]
+### April 13th, 2023 Patrick, Jack and Antoine [~1.25h]
 Discuss and Give final tasks to frontend guys (Patrick and Jack) and adapting for each's systems
 
 ### April 13th, 2023 Ozan and Antoine [~3h]
 Integrating notification system in main branch, considering all new features
+
+### April 14th, 2023 [~1h]
+Full team meeting discussing remaining parts of the project
