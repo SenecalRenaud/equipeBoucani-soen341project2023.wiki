@@ -154,3 +154,31 @@ TBD if google login will be used.
 * Impact: Medium, users would not be able to sort the postings
 
 * Countermeasures: Integration Testing, manual testing
+
+##Story #2: As a user, I want to be able to access all website features and functions without encountering any bugs or errors, so that I can have a seamless user experience.
+
+**Story Points:** 10
+
+* Reason: This user story is complex and requires extensive testing and bug-fixing to ensure all website features are functioning seamlessly without any errors or bugs.
+
+**Tasks:**
+* Conduct thorough testing of website functions and features.
+* Identify and resolve any bugs or errors that are found.
+* Test the website's compatibility with different browsers and devices.
+* Optimize website performance to ensure fast loading times.
+* Implement automatic error reporting for faster bug resolution.
+
+**Acceptance criteria:**
+
+* All website functions and features are working seamlessly without any errors or bugs.
+* The website loads quickly and is compatible with different browsers and devices.
+
+**Risk:**
+
+* There is a risk that some bugs or errors may go undetected, which could affect the user experience.
+
+* Probability: Moderate, as extensive testing will be conducted, but it is impossible to catch all bugs.
+
+* Impact: Moderate to high, as even minor bugs can negatively affect the user experience and lead to frustration and user churn.
+
+* Countermeasures: Conduct frequent testing and bug-fixing, implement automatic error reporting, and monitor user feedback to detect and resolve any issues as quickly as possible.
