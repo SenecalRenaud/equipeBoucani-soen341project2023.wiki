@@ -155,7 +155,7 @@ TBD if google login will be used.
 
 * Countermeasures: Integration Testing, manual testing
 
-##Story #2: As a user, I want to be able to access all website features and functions without encountering any bugs or errors, so that I can have a seamless user experience.
+## Story #7: As a user, I want to be able to access all website features and functions without encountering any bugs or errors, so that I can have a seamless user experience.
 
 **Story Points:** 10
 
